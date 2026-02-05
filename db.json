@@ -1,0 +1,33 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Học React",
+      "dueDate": "2025-03-01",
+      "priority": "high",
+      "status": false
+    },
+    {
+      "id": 2,
+      "title": "Viết báo cáo",
+      "dueDate": "2025-03-05",
+      "priority": "medium",
+      "status": true
+    },
+    {
+      "id": 3,
+      "title": "Viết báo cáo",
+      "dueDate": "2025-03-05",
+      "priority": "medium",
+      "status": true
+    },
+    {
+      "title": "hetnen",
+      "dueDate": "2026-02-05",
+      "priority": "low",
+      "status": true,
+      "id": 4
+    }
+  ],
+  "users": []
+}
